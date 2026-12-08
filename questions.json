@@ -1,0 +1,552 @@
+[
+  {
+    "categorie": "Manga",
+    "question": "Quel est le nom du grimoire d'Asta dans Black Clover ?",
+    "choix": [
+      "Grimoire à trèfle à 5 feuilles",
+      "Grimoire de vent",
+      "Grimoire d'ombre",
+      "Grimoire de lumière"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Quel est l'esprit élémentaire lié à Yuno dans Black Clover ?",
+    "choix": [
+      "Sylphide (Bell)",
+      "Salamandre",
+      "Ondine",
+      "Gnome"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Quel est le rêve ultime de Monkey D. Luffy dans One Piece ?",
+    "choix": [
+      "Devenir le Roi des Pirates",
+      "Devenir Amiral de la Marine",
+      "Trouver les sept Dragon Balls",
+      "Devenir Hokage"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Quel fruit du démon Luffy a-t-il mangé ?",
+    "choix": [
+      "Gomu Gomu no Mi (Hito Hito no Mi, modèle Nika)",
+      "Mera Mera no Mi",
+      "Ope Ope no Mi",
+      "Suna Suna no Mi"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Quel est le nom du démon scellé en Naruto Uzumaki ?",
+    "choix": [
+      "Kurama",
+      "Shukaku",
+      "Matatabi",
+      "Gyuki"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Quel village ninja est celui de Naruto ?",
+    "choix": [
+      "Konoha",
+      "Suna",
+      "Kiri",
+      "Iwa"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Qui est l'auteur du manga Dragon Ball ?",
+    "choix": [
+      "Akira Toriyama",
+      "Eiichiro Oda",
+      "Masashi Kishimoto",
+      "Koyoharu Gotouge"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Comment s'appelle le cahier mortel dans Death Note ?",
+    "choix": [
+      "Death Note",
+      "Soul Book",
+      "Shinigami Tome",
+      "Dark Grimoire"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Quel est le nom du shinigami qui accompagne Light Yagami ?",
+    "choix": [
+      "Ryuk",
+      "Rem",
+      "L",
+      "Near"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Dans Demon Slayer, quel style de respiration utilise Tanjiro Kamado au début ?",
+    "choix": [
+      "Souffle de l'Eau",
+      "Souffle de la Foudre",
+      "Souffle de la Flamme",
+      "Souffle de la Pierre"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Comment s'appelle la sœur de Tanjiro dans Demon Slayer ?",
+    "choix": [
+      "Nezuko Kamado",
+      "Shinobu Kocho",
+      "Mitsuri Kanroji",
+      "Kanao Tsuyuri"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Dans Jujutsu Kaisen, quel fléau réside en Yuji Itadori ?",
+    "choix": [
+      "Ryomen Sukuna",
+      "Mahito",
+      "Jogo",
+      "Suguru Geto"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Quel est le nom du professeur aux yeux bleus de Yuji dans Jujutsu Kaisen ?",
+    "choix": [
+      "Satoru Gojo",
+      "Kento Nanami",
+      "Aoi Todo",
+      "Megumi Fushiguro"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Dans L'Attaque des Titans (Shingeki no Kyojin), comment s'appelle le héros ?",
+    "choix": [
+      "Eren Jäger",
+      "Levi Ackerman",
+      "Reiner Braun",
+      "Zeke Jäger"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Quel est le nom du héros de My Hero Academia ?",
+    "choix": [
+      "Izuku Midoriya",
+      "Shoto Todoroki",
+      "Eijiro Kirishima",
+      "Mirio Togata"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Comment s'appelle le pouvoir transmis à Izuku Midoriya ?",
+    "choix": [
+      "One For All",
+      "All For One",
+      "Demi-Givre Demi-Feu",
+      "Explosion"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Dans Hunter x Hunter, quel est le père de Gon Freecss ?",
+    "choix": [
+      "Ging Freecss",
+      "Isaac Netero",
+      "Hisoka Morow",
+      "Silva Zoldyck"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Dans Fullmetal Alchemist, quelle est la loi fondamentale de l'alchimie ?",
+    "choix": [
+      "L'échange équivalent",
+      "La transmutation infinie",
+      "Le cercle éternel",
+      "La fusion élémentaire"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Quel est le nom de l'épée principale de Guts dans Berserk ?",
+    "choix": [
+      "Pourfendeur de dragons (Dragon Slayer)",
+      "Excalibur",
+      "Zangetsu",
+      "Samehada"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Dans Bleach, quel est le nom du zanpakuto d'Ichigo Kurosaki ?",
+    "choix": [
+      "Zangetsu",
+      "Senbonzakura",
+      "Ryujin Jakka",
+      "Kyoka Suigetsu"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Dans Tokyo Ghoul, quel est le nom du protagoniste ?",
+    "choix": [
+      "Ken Kaneki",
+      "Kotaro Amon",
+      "Kisho Arima",
+      "Shu Tsukiyama"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Dans Blue Lock, quel est l'objectif principal des joueurs ?",
+    "choix": [
+      "Devenir le meilleur attaquant (buteur) du monde",
+      "Gagner la coupe de tennis scolaire",
+      "Devenir capitaine d'un équipage de basket",
+      "Remporter un tournoi de shogi"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Dans Haikyuu!!, quel sport est au centre de l'histoire ?",
+    "choix": [
+      "Le volley-ball",
+      "Le badminton",
+      "Le handball",
+      "Le rugby"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Quel est le nom du héros de Chainsaw Man ?",
+    "choix": [
+      "Denji",
+      "Aki Hayakawa",
+      "Makima",
+      "Kishibe"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Manga",
+    "question": "Comment s'appelle le petit démon tronçonneuse compagnon de Denji ?",
+    "choix": [
+      "Pochita",
+      "Nyanko-sensei",
+      "Happy",
+      "Keroro"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quelle est la capitale politique du Cameroun ?",
+    "choix": [
+      "Yaoundé",
+      "Douala",
+      "Garoua",
+      "Bafoussam"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quel est le plus long fleuve d'Afrique ?",
+    "choix": [
+      "Le Nil",
+      "Le Zambèze",
+      "Le Limpopo",
+      "Le Sénégal"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quelle planète est surnommée la planète rouge ?",
+    "choix": [
+      "Mars",
+      "Vénus",
+      "Jupiter",
+      "Saturne"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quel est l'océan le plus vaste de la Terre ?",
+    "choix": [
+      "L'océan Pacifique",
+      "L'océan Atlantique",
+      "L'océan Indien",
+      "L'océan Arctique"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Combien y a-t-il de continents sur Terre (modèle standard à 7 continents) ?",
+    "choix": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quel est le symbole chimique de l'eau ?",
+    "choix": [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Dans quel pays se trouve le Machu Picchu ?",
+    "choix": [
+      "Au Pérou",
+      "Au Chili",
+      "En Colombie",
+      "En Bolivie"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quel organe pompe le sang dans tout le corps humain ?",
+    "choix": [
+      "Le cœur",
+      "Les poumons",
+      "Le foie",
+      "Les reins"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quelle est la capitale du Japon ?",
+    "choix": [
+      "Tokyo",
+      "Osaka",
+      "Kyoto",
+      "Sapporo"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Combien de minutes y a-t-il dans deux heures et demie ?",
+    "choix": [
+      "150 minutes",
+      "120 minutes",
+      "180 minutes",
+      "135 minutes"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quel est l'animal terrestre le plus rapide ?",
+    "choix": [
+      "Le guépard",
+      "Le lion",
+      "L'antilope",
+      "Le cheval de course"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
+    "choix": [
+      "1969",
+      "1959",
+      "1975",
+      "1981"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quel est le métal le plus abondant dans la croûte terrestre ?",
+    "choix": [
+      "L'aluminium",
+      "L'or",
+      "Le cuivre",
+      "Le plomb"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quelle est la langue officielle la plus parlée au Brésil ?",
+    "choix": [
+      "Le portugais",
+      "L'espagnol",
+      "Le français",
+      "L'anglais"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quel est le plus grand mammifère vivant sur Terre ?",
+    "choix": [
+      "La baleine bleue",
+      "L'éléphant d'Afrique",
+      "La girafe",
+      "L'orque"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Combien de côtés possède un hexagone ?",
+    "choix": [
+      "6",
+      "5",
+      "7",
+      "8"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quel gaz les plantes absorbent-elles principalement pour faire la photosynthèse ?",
+    "choix": [
+      "Le dioxyde de carbone (CO2)",
+      "L'azote",
+      "L'hélium",
+      "Le néon"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quel est le pays le plus peuplé d'Afrique ?",
+    "choix": [
+      "Le Nigeria",
+      "L'Égypte",
+      "L'Éthiopie",
+      "La République démocratique du Congo"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quel instrument mesure la température ?",
+    "choix": [
+      "Le thermomètre",
+      "Le baromètre",
+      "Le chronomètre",
+      "L'hygromètre"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quelle est la couleur obtenue en mélangeant du bleu et du jaune ?",
+    "choix": [
+      "Le vert",
+      "Le violet",
+      "L'orange",
+      "Le marron"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Dans quel pays se situe le mont Kilimandjaro ?",
+    "choix": [
+      "En Tanzanie",
+      "Au Maroc",
+      "Au Sénégal",
+      "À Madagascar"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Combien y a-t-il de jours dans une année bissextile ?",
+    "choix": [
+      "366",
+      "365",
+      "364",
+      "367"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quel est l'astre qui éclaire principalement la Terre pendant la journée ?",
+    "choix": [
+      "Le Soleil",
+      "La Lune",
+      "Sirius",
+      "Polaris"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quelle est la monnaie utilisée au Japon ?",
+    "choix": [
+      "Le yen",
+      "Le won",
+      "Le yuan",
+      "Le ringgit"
+    ],
+    "reponse": 0
+  },
+  {
+    "categorie": "Culture",
+    "question": "Quel est le plus petit nombre premier ?",
+    "choix": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "reponse": 0
+  }
+]
