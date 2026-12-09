@@ -20,6 +20,22 @@ def formater_vies(vies: int) -> str:
     return ("♥ " * pleines + "♡ " * vides).strip()
 
 
+def obtenir_texte_bouton(ctrl) -> str:
+    if getattr(ctrl, "data", None) is not None:
+        return str(ctrl.data)
+    content = getattr(ctrl, "content", None)
+    if isinstance(content, str):
+        return content
+    return str(getattr(ctrl, "text", ""))
+
+
+def definir_texte_bouton(btn, valeur: str):
+    if hasattr(btn, "text"):
+        btn.text = valeur
+    elif hasattr(btn, "content"):
+        btn.content = valeur
+
+
 def main(page: ft.Page):
     page.title = "Quiz Maths 3e"
     page.bgcolor = "#0F172A"
@@ -156,6 +172,7 @@ def main(page: ft.Page):
         for opt in options:
             btn = ft.Button(
                 opt,
+                data=opt,
                 width=400,
                 height=44,
                 bgcolor="#0F172A",
@@ -185,7 +202,7 @@ def main(page: ft.Page):
             bouton_clique.bgcolor = "#B91C1C"
             bouton_clique.color = "#FFFFFF"
             for ctrl in colonne_choix.controls:
-                if isinstance(ctrl, ft.Button) and ctrl.text == rep_ok:
+                if isinstance(ctrl, ft.Button) and obtenir_texte_bouton(ctrl) == rep_ok:
                     ctrl.bgcolor = "#15803D"
                     ctrl.color = "#FFFFFF"
 
@@ -193,9 +210,9 @@ def main(page: ft.Page):
             ctrl.disabled = True
 
         if vies <= 0:
-            bouton_suivant.text = "Voir le résultat"
+            definir_texte_bouton(bouton_suivant, "Voir le résultat")
         else:
-            bouton_suivant.text = "Question suivante"
+            definir_texte_bouton(bouton_suivant, "Question suivante")
 
         bouton_suivant.visible = True
         page.update()
