@@ -21,7 +21,7 @@ def formater_vies(vies: int) -> str:
 
 
 def main(page: ft.Page):
-    page.title = "Quiz Culture & Manga"
+    page.title = "Quiz Maths 3e"
     page.bgcolor = "#0F172A"
     page.theme_mode = ft.ThemeMode.DARK
     page.horizontal_alignment = ft.CrossAxisAlignment.CENTER
@@ -137,14 +137,19 @@ def main(page: ft.Page):
             return
 
         q = questions[index]
-        bonne = q["choix"][q["reponse"]]
+        rep_brute = q["reponse"]
+        if isinstance(rep_brute, int) and 0 <= rep_brute < len(q["choix"]):
+            bonne = q["choix"][rep_brute]
+        else:
+            bonne = str(rep_brute)
+
         options = q["choix"][:]
         random.shuffle(options)
 
         texte_progression.value = f"Question {index + 1} / {len(questions)}"
         texte_vies.value = formater_vies(vies)
         texte_score.value = f"Score : {score}"
-        badge_cat.content.value = q["categorie"].upper()
+        badge_cat.content.value = str(q.get("categorie", "Maths 3e")).upper()
         badge_cat.visible = True
         texte_question.value = q["question"]
 
@@ -180,7 +185,7 @@ def main(page: ft.Page):
             bouton_clique.bgcolor = "#B91C1C"
             bouton_clique.color = "#FFFFFF"
             for ctrl in colonne_choix.controls:
-                if isinstance(ctrl, ft.Button) and ctrl.content == rep_ok:
+                if isinstance(ctrl, ft.Button) and ctrl.text == rep_ok:
                     ctrl.bgcolor = "#15803D"
                     ctrl.color = "#FFFFFF"
 
